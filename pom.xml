@@ -18,11 +18,16 @@
 
     <dependencies>
 
-        <!-- Dependências NetBeans -->
         <dependency>
             <groupId>org.netbeans.api</groupId>
             <artifactId>org-openide-modules</artifactId>
             <version>RELEASE310</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.github.librepdf</groupId>
+            <artifactId>openpdf</artifactId>
+            <version>2.0.3</version>
         </dependency>
 
         <dependency>
@@ -31,14 +36,12 @@
             <version>RELEASE310</version>
         </dependency>
 
-        <!-- Interface gráfica -->
         <dependency>
             <groupId>com.formdev</groupId>
             <artifactId>flatlaf</artifactId>
             <version>3.7.2</version>
         </dependency>
 
-        <!-- Banco de dados PostgreSQL -->
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>

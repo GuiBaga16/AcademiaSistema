@@ -41,6 +41,7 @@ public class TelaPrincipal extends javax.swing.JFrame {
         btnTreinoExercicios = new javax.swing.JButton();
         btnAlunosTreino = new javax.swing.JButton();
         btnConfiguracao = new javax.swing.JButton();
+        btnRelatorios = new javax.swing.JButton();
         jMenuBar1 = new javax.swing.JMenuBar();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
@@ -138,6 +139,15 @@ public class TelaPrincipal extends javax.swing.JFrame {
         btnConfiguracao.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         btnConfiguracao.addActionListener(this::btnConfiguracaoActionPerformed);
 
+        btnRelatorios.setBackground(new java.awt.Color(23, 23, 23));
+        btnRelatorios.setText("Gerar Relatorios");
+        btnRelatorios.setBorder(null);
+        btnRelatorios.setBorderPainted(false);
+        btnRelatorios.setContentAreaFilled(false);
+        btnRelatorios.setFocusPainted(false);
+        btnRelatorios.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        btnRelatorios.addActionListener(this::btnRelatoriosActionPerformed);
+
         javax.swing.GroupLayout pnlMenuLayout = new javax.swing.GroupLayout(pnlMenu);
         pnlMenu.setLayout(pnlMenuLayout);
         pnlMenuLayout.setHorizontalGroup(
@@ -152,7 +162,8 @@ public class TelaPrincipal extends javax.swing.JFrame {
                     .addComponent(btnTipoTreino, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addComponent(btnTreinoExercicios, javax.swing.GroupLayout.DEFAULT_SIZE, 177, Short.MAX_VALUE)
                     .addComponent(btnAlunosTreino, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(btnConfiguracao, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                    .addComponent(btnConfiguracao, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(btnRelatorios, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                 .addContainerGap())
         );
         pnlMenuLayout.setVerticalGroup(
@@ -173,6 +184,8 @@ public class TelaPrincipal extends javax.swing.JFrame {
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(btnAlunosTreino)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(btnRelatorios)
+                .addGap(18, 18, 18)
                 .addComponent(btnConfiguracao)
                 .addGap(15, 15, 15))
         );
@@ -239,6 +252,10 @@ public class TelaPrincipal extends javax.swing.JFrame {
     private void btnAlunosActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnAlunosActionPerformed
         abrirTela(new TelaAlunoInterna());
     }//GEN-LAST:event_btnAlunosActionPerformed
+
+    private void btnRelatoriosActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnRelatoriosActionPerformed
+        abrirTela(new TelaRelatoriosInterna());
+    }//GEN-LAST:event_btnRelatoriosActionPerformed
 
     private void configurarLayout() {
 
@@ -433,6 +450,7 @@ public class TelaPrincipal extends javax.swing.JFrame {
     private javax.swing.JButton btnConfiguracao;
     private javax.swing.JButton btnEquipamentos;
     private javax.swing.JButton btnExercicios;
+    private javax.swing.JButton btnRelatorios;
     private javax.swing.JButton btnTipoTreino;
     private javax.swing.JButton btnTreinoExercicios;
     private javax.swing.JButton btnTreinos;
