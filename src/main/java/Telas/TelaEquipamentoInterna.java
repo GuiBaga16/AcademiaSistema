@@ -55,6 +55,7 @@ public class TelaEquipamentoInterna extends javax.swing.JInternalFrame {
         btnSalvar = new javax.swing.JButton();
 
         setClosable(true);
+        setTitle("Equipamentos");
 
         lblPesquisa.setText("Pesquisar");
 

@@ -65,6 +65,7 @@ public class TelaTreinoExercicioInterna extends javax.swing.JInternalFrame {
         jLabel5 = new javax.swing.JLabel();
 
         setClosable(true);
+        setTitle("Exercicios para treino");
 
         lblPesquisa.setText("Pesquisar");
 

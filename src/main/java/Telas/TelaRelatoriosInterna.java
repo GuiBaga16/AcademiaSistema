@@ -35,6 +35,9 @@ public class TelaRelatoriosInterna extends javax.swing.JInternalFrame {
         cbRelatorios = new javax.swing.JComboBox<>();
         jButton1 = new javax.swing.JButton();
 
+        setClosable(true);
+        setTitle(org.openide.util.NbBundle.getMessage(TelaRelatoriosInterna.class, "TelaRelatoriosInterna.title")); // NOI18N
+
         cbRelatorios.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Alunos cadastrados", "Equipamentos cadastrados", "Exercícios cadastrados", "Treinos cadastrados", "Alunos por treino" }));
 
         jButton1.setText(org.openide.util.NbBundle.getMessage(TelaRelatoriosInterna.class, "TelaRelatoriosInterna.jButton1.text")); // NOI18N

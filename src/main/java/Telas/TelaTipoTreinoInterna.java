@@ -52,6 +52,7 @@ public class TelaTipoTreinoInterna extends javax.swing.JInternalFrame {
         btnSalvar = new javax.swing.JButton();
 
         setClosable(true);
+        setTitle("Tipos de treinos");
 
         lblPesquisa.setText("Pesquisar");
 

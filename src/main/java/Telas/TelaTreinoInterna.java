@@ -51,6 +51,7 @@ public class TelaTreinoInterna extends javax.swing.JInternalFrame {
         cbxTreino = new javax.swing.JComboBox<>();
 
         setClosable(true);
+        setTitle("Treino");
 
         lblPesquisa.setText("Pesquisar");
 

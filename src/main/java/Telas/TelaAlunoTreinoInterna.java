@@ -73,6 +73,7 @@ public class TelaAlunoTreinoInterna extends javax.swing.JInternalFrame {
         cbxEquipamento1 = new javax.swing.JComboBox<>();
 
         setClosable(true);
+        setTitle("Treino para Alunos");
 
         jInternalFrame1.setClosable(true);
 

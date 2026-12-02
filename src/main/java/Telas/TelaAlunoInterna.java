@@ -55,6 +55,7 @@ public class TelaAlunoInterna extends javax.swing.JInternalFrame {
         btnSalvar = new javax.swing.JButton();
 
         setClosable(true);
+        setTitle("Alunos");
 
         lblPesquisa.setText("Pesquisar");
 

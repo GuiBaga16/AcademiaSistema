@@ -54,6 +54,7 @@ public class TelaExercicioInterna extends javax.swing.JInternalFrame {
         cbxEquipamento = new javax.swing.JComboBox<>();
 
         setClosable(true);
+        setTitle("Exercícios");
 
         lblPesquisa.setText("Pesquisar");
 
